@@ -27,9 +27,9 @@
         - "position='0 0 0'" centers it on the marker.
         - "scale='1 1 1'" (or adjusted) depending on model size. Use 0.5 if too big.
       -->
-      <a-entity gltf-model="#guitarra1" scale="0.5 0.5 0.5" position="0 0 0" rotation="-90 0 0"
-        animation="property: rotation; from: -90 0 0; to: -90 360 0; loop: true; dur: 8000; easing: linear">
-      </a-entity>
+      <!-- Text entity instead of 3D model -->
+      <a-text value="HOLA BEBOTA" position="0 0.5 0" align="center" rotation="-90 0 0" color="pink" width="6">
+      </a-text>
     </a-marker>
 
     <!-- Camera entity -->
